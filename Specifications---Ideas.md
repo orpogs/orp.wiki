@@ -29,5 +29,5 @@ The documents are already configured in terms of format, quantity, finish and ed
 
 
    Level 4 = Administrator
-
+  The Administrator doc profile can create, delete, and suspend user accounts. It can add network printers for reprographic flus. It can also manage the server
 
